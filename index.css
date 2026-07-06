@@ -1,0 +1,396 @@
+ul{
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    color: white;
+    font-size: 32px;
+}
+
+    @media(min-width:48px) and (max-width:600px){
+        ul{
+            font-size: 8px;
+            padding: 5px;
+            margin: 10px;
+        }
+        .l{
+              font-size: 12px;
+        }
+        .k{
+            width:10px;
+        }
+       div .food{
+            display: grid;
+            grid-template-columns: 1fr;
+        }
+      div .team{
+            flex-direction: column;
+            margin-bottom: 20px;
+        }
+        div  .drink{
+            display: grid;
+           grid-template-columns: 1fr;
+        }
+        div .menu{
+            display: grid;
+            grid-template-columns: 1fr;
+            
+        }
+        div .hero{
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 20px;
+            align-items: center;
+            box-sizing: border-box;
+            margin: 10px;
+            padding-right: 5px;
+            display: flex;
+            flex-wrap: wrap;
+    
+        }
+        div img{
+            width: 190px;
+        }
+        .card img{
+            width: 100%;
+        }
+        div .love{
+            width: 100%;
+            display:flex;
+            flex-direction: column;
+        }
+        div .q{
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            align-items: center;
+        }
+        div .work{
+            width: 100%;
+         }
+         div .good{
+            width: 100%;
+         }
+         div .card{
+            padding: 30px;
+            width: 50%;
+
+         }
+         
+         
+    }
+    @media (min-width: 600px) and (max-width:1024px){
+        div .food{
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+        }
+      div .team{
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            margin-top: 80px;
+            gap: 1px;
+
+        }
+        div  .drink{
+            display: grid;
+           grid-template-columns: repeat(2, 1fr); 
+        }
+        div .menu{
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            padding-right: 20px;
+            gap: 10px;
+        }
+        div.rest{
+            font-size: 5px;
+        }
+        
+    }
+    
+
+header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    background-color: black;
+    color: white;
+    border: 2px solid black;
+    padding: 5px;
+    border-radius: 5px;
+
+}
+.hero{
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: row;
+    padding: 30px;
+    background-color: white ;
+    color: black;
+    border: 5px solid orangered;
+    margin: 5px;
+     border-radius: 5px;
+}
+.img{
+    width: 50%;
+}
+.love{
+    width: 50%;
+}
+.menu{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 5px;
+    background-color: white;
+    color: black;
+    padding: 30px;
+    border: 2px solid orangered;
+    margin-bottom: 20px;
+    
+    
+}
+.card {
+    align-items: center;
+    border: 1px solid orangered;
+    background-color:white;
+    border-radius: 12px;
+    color: black;
+    padding: 5px;
+    margin: 5px;
+    text-align: center;
+     
+    
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+.l{
+    font-family: Arial, Helvetica, sans-serif;
+  
+    
+}
+button{
+    padding: 10px;
+    align-items: center;
+    
+    background-color: orangered;
+}
+
+
+.a table{
+    width: 100%;
+    padding: 20PX;
+    border: 2px solid orangered;
+    
+    
+}
+.a th{
+    border: 2px solid orangered;
+    align-items: center;
+    padding: 10px;
+}
+footer{
+    background-color: black;
+    color: white;
+    text-align: center;
+}
+.h{
+    text-align: center;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif ;
+    color: orangered;
+    background-color: white;
+}
+.q{
+   box-sizing: border-box;
+    display: flex;
+    flex-direction: row;
+    padding: 15px;
+    color: black;
+    background-color: white ;
+    border: 5px solid green;
+    
+     border-radius: 5px;
+}
+.work{
+     
+    width: 50%;
+    
+
+}
+.good{
+
+    width: 50%;
+    
+}
+.d{
+    text-align: center;
+    color: green;
+    
+}
+.o{
+
+
+    display: flex;
+    flex-direction: row;
+    border: 2px solid green;
+    margin: 20px;
+    padding: 12px;
+    background-color: white;
+    color: black;
+    text-align: center;
+}
+.team{
+    display: flex;
+    flex-direction: row;
+    gap: 70px;
+    align-items: center;
+    border: 1px solid green;
+    }
+    .alt{
+        border: 5px solid green;
+        border-radius: 5px ;
+        padding: 30px;
+        background-color: white;
+        color: black;
+        
+        margin: 30px;
+    }
+    .food{
+          display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        background-color: white;
+        color: black;
+        gap: 20px;
+        
+
+    }
+    .y{
+      border: 2px solid indigo;
+      background-color: white;
+      text-align: center;
+    }
+    .i{
+        text-align: center;
+        color: indigo;
+    }
+    .dri{
+        color: indigo;
+        text-align: center;
+    }
+    .j{
+        background-color: indigo;
+        color: white;
+        margin-bottom: 10px;
+    }
+    .drink{
+        display: grid;
+        grid-template-columns: repeat(2, 2fr);
+        gap: 30px;
+    }
+    .f{
+        border: 2px solid indigo;
+        background-color: white;
+        color: black;
+        text-align: center;
+        
+    }
+    .form{
+        background-color: white;
+        padding: 30px;
+        border-radius: 12px;
+        border: 3px solid blue;
+        margin-bottom: 10px;
+    }
+    label{
+      display: block; 
+    }
+    input[type="text"], input[type="number"], input[type="date"], input[type="email"]{
+          border: 3px solid blue;
+        background-color: white;
+        color: black;
+        width: 100%;
+        padding: 8px;
+
+    }
+
+    table{
+        
+        width: 80%;
+        margin: 20px;
+        border: 2px solid blue;
+        
+    }
+    .parent{
+        padding: 20px;
+    }
+   th, td{
+        border: solid blue;
+        padding: 8px 12px;
+        text-align: center;
+        background-color: white;
+        color: black;
+    }
+    .p{
+        color: blue;
+        text-align: center;
+    }
+    .v{
+        border: 2px solid blue;
+        background-color: white;
+        color: black;
+    }
+    .t{
+        border: 2px solid blue;
+        background-color: white;
+        color: black;
+        padding: 10px;
+        display: flex;
+        margin: 10px;
+        
+        
+    }
+    
+   .k{
+    background-color: blue;
+    color: white;
+    padding: 16px;
+    border: 1px  black;
+    border-radius: 10px;
+    display: block;
+    margin: 0 auto;
+    width: 20I0px;
+    margin-top: 12px ;
+}
+    .container{
+        border: 3px solid black;
+        border-radius: 20px;
+        background-color: orangered;
+    }
+    .rest{
+        border: 3px solid black;
+        border-radius: 20px;
+        background-color: green;
+    }
+    .hello{
+        border: 3px solid black;
+        border-radius: 20px;
+        background-color: indigo;
+        margin-top: 10px;
+    }
+    .hi{
+        border: 3px solid black;
+        border-radius: 20px;
+        background-color: blue;
+    }
+  
+    footer{
+        height: 80px;
+        
+    }
+    
+       
+
+    
+
+    
